@@ -58,4 +58,4 @@ This self-initiated public-data work sample combines data preparation, descripti
 
 ## Reuse
 
-Code is MIT licensed (see `LICENSE`). Eurostat data retain their own [reuse conditions](https://ec.europa.eu/eurostat/about-us/policies/copyright); cite Eurostat and preserve qualifications. This repository has no affiliation with or endorsement from Eurostat, EPPO or MUCF.
+Code is MIT licensed (see `LICENSE`). Eurostat data retain their own [reuse conditions](https://ec.europa.eu/eurostat/help/copyright-notice); cite Eurostat and preserve qualifications. This repository has no affiliation with or endorsement from Eurostat, EPPO or MUCF.
