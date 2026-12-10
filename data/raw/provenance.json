@@ -1,0 +1,8 @@
+{
+  "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_cpsh1?lang=EN&freq=A&strucpro=AR_THS_HA&sinceTimePeriod=2014&untilTimePeriod=2023&geo=CH&geo=DE&geo=FR&geo=IT&geo=ES&geo=NL&geo=PL&crops=F1110&crops=F1120&crops=S0000&crops=V4100&crops=I4000",
+  "retrieved_at_utc": "2026-12-10T17:56:25.805004+00:00",
+  "sha256": "e7aaac267a21acba082831dded1fba8f220805c1c0f6190d2988a20e9b77f76e",
+  "dataset": "apro_cpsh1",
+  "indicator": "AR_THS_HA",
+  "scope": "Seven countries, five selected crops, 2014\u20132023; independent work sample."
+}

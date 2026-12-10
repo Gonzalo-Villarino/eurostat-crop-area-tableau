@@ -1,0 +1,22 @@
+European crop area and reporting coverage
+Public data work sample
+Gonzalo Villarino Pizarro
+
+Purpose and scope
+This descriptive work sample examines reported area for apples, pears, strawberries, carrots and hops in seven European countries from 2014 to 2023. It combines an inspectable Python workflow with an interactive Tableau dashboard. It is self-initiated work, not a commissioned collaboration or an official minor-crop assessment.
+
+What the data show
+Of 350 expected country–crop–year records, 347 contain numeric values. Swiss hops in 2017 are confidential; Italian hops in 2014 and 2015 have no value supplied. The coverage table therefore shows 9/10 reported years for Swiss hops, 8/10 for Italian hops and 10/10 for all other series. Reported coverage measures availability, not quality: eight records carry qualifications, and a numeric zero marked not significant is not proof of absence.
+
+Swiss carrot area was reported as 1,920 ha in 2014 and 2,200 ha in 2023, a descriptive increase of 280 ha or 14.6%. The 2014 value is estimated. Complete three-year means rose from 1,966.7 ha in 2014–2016 to 2,240 ha in 2021–2023, a 13.9% increase. The agreement between these descriptive comparisons does not identify a cause or establish statistical significance. Swiss apple area fell from 3,860 ha to 3,650 ha, or 5.4%, also using an estimated 2014 baseline.
+
+Method and limits
+Eurostat apro_cpsh1, indicator AR_THS_HA, reports area in thousand hectares. Values were multiplied by 1,000, with raw data, retrieval provenance and source flags retained. Area conventions vary by crop. No missing observation was replaced with zero. Fixed-endpoint percentages require both endpoints and a baseline of at least 100 ha; this is a display rule, not a significance test. Complete three-year means provide a sensitivity comparison; partial windows are not averaged.
+
+These area series do not establish production value, pesticide demand, crop-protection gaps or causes of change. Extending the analysis would require agreed crop definitions, additional data and subject-matter validation. No EUMUDA or pesticide-use data are included. The work demonstrates a reproducible workflow and introductory Tableau practice.
+
+Source and reproducibility
+Eurostat crop statistics https://doi.org/10.2908/APRO_CPSH1
+Metadata https://ec.europa.eu/eurostat/cache/metadata/en/apro_cp_esms.htm
+Code and data https://github.com/Gonzalo-Villarino/eurostat-crop-area-tableau
+Run python3 scripts/build_dataset.py against the retained snapshot. Source qualifiers and missing reasons are preserved in the processed CSVs.

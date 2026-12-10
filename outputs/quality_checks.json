@@ -1,0 +1,12 @@
+{
+  "expected_rows": 350,
+  "reported_rows": 347,
+  "missing_rows": 3,
+  "flagged_rows": 8,
+  "duplicate_keys": 0,
+  "negative_areas": 0,
+  "endpoint_changes_available": 32,
+  "missing_policy": "Empty CSV value = missing, never zero; no imputation.",
+  "unit_conversion": "Area_ha = Area_thousand_ha * 1000",
+  "limits": "Selected crop areas only; not official minor-crop classification, market value, pesticide need, causal effects or regulatory recommendations."
+}

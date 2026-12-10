@@ -1,0 +1,8 @@
+Dashboard walkthrough
+
+1. Open the European crop area and coverage dashboard. Select a single crop in the dropdown. The trend panel uses individual points, without connecting lines or interpolated values, to show reported area in hectares for seven countries, 2014–2023. The right-hand table remains an overview of all crops.
+2. Select Hops. Check the coverage table: CH 9, IT 8; other countries 10. Missing observations remain absent in the data, never zero. Country codes: CH Switzerland, DE Germany, ES Spain, FR France, IT Italy, NL Netherlands, PL Poland.
+3. Select Carrots. Read the area tooltip for Switzerland in 2014 and 2023 and compare with the interpretation brief. The estimated-baseline flag is in the CSV audit, not currently shown in the chart tooltip.
+4. Countries have very different absolute areas; this chart is not an indexed relative-growth comparison. Compare like crops and inspect smaller series in the data if the scale compresses them.
+5. Open crop_area_summary.csv. Compare fixed endpoints with complete three-year means, and read all-year flags and missing reasons before interpreting a change.
+6. Explain the boundary: crop area alone cannot identify pesticide demand, monetary value, causes or official minor-crop status.
